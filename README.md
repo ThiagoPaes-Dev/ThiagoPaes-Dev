@@ -73,8 +73,8 @@
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=ThiagoPaes-Dev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoPaes-Dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais usadas" />
+  <img height="200" src="https://raw.githubusercontent.com/ThiagoPaes-Dev/ThiagoPaes-Dev/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas do GitHub" />
+  <img height="200" src="https://raw.githubusercontent.com/ThiagoPaes-Dev/ThiagoPaes-Dev/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
 </div>
 
 ---
