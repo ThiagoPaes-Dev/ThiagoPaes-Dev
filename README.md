@@ -70,15 +70,6 @@
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img height="200" src="https://raw.githubusercontent.com/ThiagoPaes-Dev/ThiagoPaes-Dev/main/profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas do GitHub" />
-  <img height="200" src="https://raw.githubusercontent.com/ThiagoPaes-Dev/ThiagoPaes-Dev/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas" />
-</div>
-
----
-
 ## 💭 Filosofia
 
 > *"Código não se trata apenas de resolver problemas.
