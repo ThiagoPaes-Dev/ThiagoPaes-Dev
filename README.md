@@ -74,14 +74,32 @@ Desenvolvo projetos para transformar ideias em soluções reais. Gosto de aprend
 
 ---
 
+
 ## 📊 Estatísticas do GitHub
 
-<p align="center">   <img height="180em" src="https://github-stats-extended.vercel.app/api?username=ThiagoPaes-Dev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="Estatísticas do GitHub" />   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThiagoPaes-Dev&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais utilizadas" /> </p>
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=ThiagoPaes-Dev&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"
+    width="49%"
+    height="220"
+    alt="Estatísticas do GitHub"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThiagoPaes-Dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    width="49%"
+    height="207"
+    alt="Linguagens mais utilizadas"
+  />
+</p>
 
 ### 🔥 Histórico de contribuições
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ThiagoPaes-Dev&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+  <img
+    src="https://streak-stats.demolab.com?user=ThiagoPaes-Dev&theme=tokyonight&hide_border=true&locale=pt_BR"
+    width="65%"
+    alt="Histórico de contribuições"
+  />
 </p>
 
 ---
